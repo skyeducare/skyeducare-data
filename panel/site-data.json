@@ -288,7 +288,7 @@
    "link": "https://www.youtube.com/@skyeducare"
   }
  ],
- "localEditedAt": 1795937737867,
+ "localEditedAt": 1795958561437,
  "directorTile": {
   "name": "S.K. KATARIYA",
   "role": "Director & Founder — SKY EDUCARE",
@@ -304,7 +304,7 @@
   "fbBooks": "लेखक — शिक्षण विधियाँ एवं शिक्षा मनोविज्ञान | SKY EDUCARE",
   "fbPhoto": ""
  },
- "publishedAt": 1795937737867,
+ "publishedAt": 1795958561437,
  "newLaunches": {
   "active": true,
   "eyebrow": "JUST DROPPED • 2027",
@@ -438,27 +438,212 @@
   "sub": "Real students. Real ranks. Real journeys from SKY EDUCARE classrooms to government lecturer posts.",
   "students": [
    {
-    "name": "हरीश कुमार",
+    "name": "Sanjana Kanwar",
+    "en": "Sanjana Kanwar",
+    "rank": "59",
+    "roll": "2000775",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "photo": "success/sanjana-kanwar.jpg",
+    "poster": "success/sanjana-kanwar-poster.jpg"
+   },
+   {
+    "name": "Ankita Kumari",
+    "en": "Ankita Kumari",
+    "rank": "75",
+    "roll": "1964365",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "photo": "success/ankita-kumari.jpg",
+    "poster": "success/ankita-kumari-poster.jpg"
+   },
+   {
+    "name": "Nilofar",
+    "en": "Nilofar",
+    "rank": "77",
+    "roll": "1808577",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "poster": "success/nilofar-poster.jpg"
+   },
+   {
+    "name": "Nancy Chalana",
+    "en": "Nancy Chalana",
+    "rank": "86",
+    "roll": "2035473",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "photo": "success/nancy-chalana.jpg",
+    "poster": "success/nancy-chalana-poster.jpg"
+   },
+   {
+    "name": "Pooja Samota",
+    "en": "Pooja Samota",
+    "rank": "126",
+    "roll": "2024036",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "photo": "success/pooja-samota.jpg",
+    "poster": "success/pooja-samota-poster.jpg"
+   },
+   {
+    "name": "Radha Prajapat",
+    "en": "Radha Prajapat",
+    "rank": "148",
+    "roll": "1863530",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "photo": "success/radha-prajapat.jpg",
+    "poster": "success/radha-prajapat-poster.jpg"
+   },
+   {
+    "name": "Nisha Poonia",
+    "en": "Nisha Poonia",
+    "rank": "153",
+    "roll": "1866237",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "photo": "success/nisha-poonia.jpg",
+    "poster": "success/nisha-poonia-poster.jpg"
+   },
+   {
+    "name": "Anju Singh",
+    "en": "Anju Singh",
+    "rank": "183",
+    "roll": "1982949",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "photo": "success/anju-singh.jpg",
+    "poster": "success/anju-singh-poster.jpg"
+   },
+   {
+    "name": "Ravindra Singh",
+    "en": "Ravindra Singh",
+    "rank": "219",
+    "roll": "1814154",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "photo": "success/ravindra-singh.jpg",
+    "poster": "success/ravindra-singh-poster.jpg"
+   },
+   {
+    "name": "Dhara Singh Meena",
+    "en": "Dhara Singh Meena",
+    "rank": "233",
+    "roll": "1906197",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "photo": "success/dhara-singh-meena.jpg",
+    "poster": "success/dhara-singh-meena-poster.jpg"
+   },
+   {
+    "name": "Sanjita Gurjar",
+    "en": "Sanjita Gurjar",
+    "rank": "243",
+    "roll": "1833066",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "poster": "success/sanjita-gurjar-poster.jpg"
+   },
+   {
+    "name": "Sarita Pareek",
+    "en": "Sarita Pareek",
+    "rank": "253",
+    "roll": "2028773",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "photo": "success/sarita-pareek.jpg",
+    "poster": "success/sarita-pareek-poster.jpg"
+   },
+   {
+    "name": "Manoj Kumar Sharma",
+    "en": "Manoj Kumar Sharma",
+    "rank": "268",
+    "roll": "1841906",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "photo": "success/manoj-kumar-sharma.jpg",
+    "poster": "success/manoj-kumar-sharma-poster.jpg"
+   },
+   {
+    "name": "Prakash Singh",
+    "en": "Prakash Singh",
+    "rank": "269",
+    "roll": "1832806",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "photo": "success/prakash-singh.jpg",
+    "poster": "success/prakash-singh-poster.jpg"
+   },
+   {
+    "name": "Rajesh Kumar Bunkar",
+    "en": "Rajesh Kumar Bunkar",
+    "rank": "296",
+    "roll": "1941768",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "photo": "success/rajesh-kumar-bunkar.jpg",
+    "poster": "success/rajesh-kumar-bunkar-poster.jpg"
+   },
+   {
+    "name": "Divyanshu Baswal",
+    "en": "Divyanshu Baswal",
+    "rank": "303",
+    "roll": "1944874",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "photo": "success/divyanshu-baswal.jpg",
+    "poster": "success/divyanshu-baswal-poster.jpg"
+   },
+   {
+    "name": "Vijay",
+    "en": "Vijay",
+    "rank": "341",
+    "roll": "1805369",
+    "year": "2026",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "photo": "success/vijay.jpg",
+    "poster": "success/vijay-poster.jpg"
+   },
+   {
+    "name": "Harish Kumar",
+    "en": "Harish Kumar",
     "rank": "43",
     "roll": "1219591",
+    "year": "2025",
     "post": "RPSC 1st Grade Lecturer (English)",
     "photo": "success/harish-kumar.jpg",
     "poster": "success/harish-kumar-poster.jpg"
    },
    {
-    "name": "परस राम",
+    "name": "Paras Ram",
+    "en": "Paras Ram",
     "rank": "88",
     "roll": "1052881",
+    "year": "2025",
     "post": "RPSC 1st Grade Lecturer (English)",
     "photo": "success/paras-ram.jpg",
     "poster": "success/paras-ram-poster.jpg"
    },
    {
-    "name": "मनोज कुमार योगी",
+    "name": "Manoj Kumar Yogi",
+    "en": "Manoj Kumar Yogi",
     "rank": "116",
     "roll": "1180032",
+    "year": "2025",
     "post": "RPSC 1st Grade Lecturer (English)",
-    "photo": "success/manoj-kumar-yogi.jpg"
+    "photo": "success/manoj-kumar-yogi.jpg",
+    "poster": "success/manoj-kumar-yogi-poster.jpg"
+   },
+   {
+    "name": "Kumar Pal",
+    "en": "Kumar Pal",
+    "rank": "124",
+    "roll": "1070283",
+    "year": "2025",
+    "post": "RPSC 1st Grade Lecturer (English)",
+    "photo": "success/kumar-pal.jpg",
+    "poster": "success/kumar-pal-poster.jpg"
    }
   ],
   "podcasts": [
@@ -481,6 +666,11 @@
     "yt": "_oNhNKw1tAo",
     "title": "RPSC 1st Grade English Result 2026 | Top Rank | Ashok Jangir",
     "guest": ""
+   },
+   {
+    "yt": "G1EDjh5YPUI",
+    "title": "RPSC 1st Grade 2026 Selected (Rank 75) Ankita Kumari Shares Her Success Journey | SKY EDUCARE",
+    "guest": "Ankita Kumari"
    }
   ],
   "ratings": {
