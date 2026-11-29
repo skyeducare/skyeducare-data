@@ -288,7 +288,7 @@
    "link": "https://www.youtube.com/@skyeducare"
   }
  ],
- "localEditedAt": 1795883455799,
+ "localEditedAt": 1795937125986,
  "directorTile": {
   "name": "S.K. KATARIYA",
   "role": "Director & Founder — SKY EDUCARE",
@@ -304,7 +304,7 @@
   "fbBooks": "लेखक — शिक्षण विधियाँ एवं शिक्षा मनोविज्ञान | SKY EDUCARE",
   "fbPhoto": ""
  },
- "publishedAt": 1795883455799,
+ "publishedAt": 1795937125986,
  "newLaunches": {
   "active": true,
   "eyebrow": "JUST DROPPED • 2027",
@@ -577,5 +577,79 @@
     "text": "Good and very experienced, Sky Educare is a golden star in Rajasthan 👍👍"
    }
   ]
+ },
+ "plus": {
+  "chatAI": false,
+  "oneSignalAppId": "",
+  "updates": "",
+  "ca": "",
+  "questions": "",
+  "papers": "",
+  "scholarship": {
+   "title": "",
+   "note": "",
+   "slabs": ""
+  },
+  "webinar": {
+   "on": false,
+   "title": "",
+   "speaker": "",
+   "at": "",
+   "duration": 60,
+   "link": "",
+   "desc": ""
+  },
+  "refer": {
+   "reward": "",
+   "terms": ""
+  },
+  "store": {
+   "upi": "",
+   "payee": "SKY EDUCARE",
+   "items": ""
+  },
+  "topperVideos": "",
+  "askAnswers": "",
+  "offer": {
+   "on": false,
+   "text": "",
+   "cta": "",
+   "link": "",
+   "ends": ""
+  },
+  "live": {
+   "on": false,
+   "title": "",
+   "at": "",
+   "link": ""
+  },
+  "leadsUrl": "https://script.google.com/macros/s/AKfycbz1NoeGT5etHMN0-Fqe8hYKTB64-wtqcsH4HKh1MIZ22R_lrXvUbGlvsRWArlPyMT6C/exec",
+  "metaPixel": "",
+  "googleAds": "",
+  "googleAdsLead": "",
+  "whatsappChannel": "",
+  "telegram": "https://t.me/skyeducare",
+  "mapQuery": "SKY EDUCARE, Sikar, Rajasthan",
+  "demo": {
+   "subjects": [
+    "RPSC 1st Grade English",
+    "RPSC 2nd Grade English",
+    "RPSC 1st Grade Hindi",
+    "RPSC 2nd Grade Hindi",
+    "REET Mains / 3rd Grade",
+    "EO / RO",
+    "GK & Rajasthan GK",
+    "Sanskrit / Shikshan Vidhiyan"
+   ],
+   "slots": [
+    "सुबह 10 से 12 बजे",
+    "दोपहर 2 से 4 बजे",
+    "शाम 6 से 8 बजे"
+   ]
+  },
+  "pdfs": [],
+  "districts": "",
+  "cutoffs": [],
+  "words": []
  }
 }
