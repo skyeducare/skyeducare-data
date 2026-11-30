@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:32:34Z",
+  "updatedAt": "2026-11-30T11:32:45Z",
   "courses": [
     {
       "id": 1,
@@ -1381,6 +1381,23 @@
     }
   ],
   "blogs": [
+    {
+      "id": "O6KNwEzQfLA",
+      "title": "RPSC 1st Grade 2026 Selected (Rank 59) Sanjna Kanwar Shares Her Success Journey | #skyeducare",
+      "date": "Nov 30, 2026",
+      "publishedAt": "2026-11-30T02:49:47+00:00",
+      "type": "short",
+      "faculty": "S.K. KATARIYA Sir (Director & Founder, Teaching Methods Author)",
+      "category": "Competitive Exams",
+      "summary": "इस वीडियो लेक्चर में S.K. KATARIYA Sir द्वारा 'RPSC 1st Grade 2026 Selected (Rank 59) Sanjna Kanwar Shares Her Success Journey | #skyeducare' विषय पर परीक्षा उपयोगी व्याख्या, ट्रिक्स एवं महत्वपूर्ण प्रश्न।",
+      "notes": [
+        "लेक्चर के मुख्य संप्रत्यय (Core Concepts) एवं नियम स्पष्टीकरण।",
+        "परीक्षा हॉल में समय प्रबंधन एवं सटीक उत्तर चयन की विशेष तकनीक।",
+        "SKY EDUCARE मोबाइल ऐप एवं पोर्टल पर उपलब्ध पैनल PDF एवं टेस्ट सीरीज।"
+      ],
+      "courseCode": "484289",
+      "courseTitle": "संस्कृत शिक्षण विधियाँ / Sanskrit Teaching Methods Book By SK Katariya"
+    },
     {
       "id": "dP3Y1HZEEsQ",
       "title": "RPSC 1st Grade 2026 Selected (Rank 75) Ankita Kumari Shares Her Success Journey | SKY EDUCARE",
