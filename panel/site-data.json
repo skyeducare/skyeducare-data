@@ -288,7 +288,7 @@
    "link": "https://www.youtube.com/@skyeducare"
   }
  ],
- "localEditedAt": 1796138048053,
+ "localEditedAt": 1796138077185,
  "directorTile": {
   "name": "S.K. KATARIYA",
   "role": "Director & Founder — SKY EDUCARE",
@@ -304,7 +304,7 @@
   "fbBooks": "लेखक — शिक्षण विधियाँ एवं शिक्षा मनोविज्ञान | SKY EDUCARE",
   "fbPhoto": ""
  },
- "publishedAt": 1796138048053,
+ "publishedAt": 1796138077185,
  "newLaunches": {
   "active": true,
   "eyebrow": "JUST DROPPED • 2027",
@@ -366,6 +366,21 @@
     "ogImage": "launch/assets/og-english-2nd-grade.jpg"
    },
    {
+    "code": "793424",
+    "slug": "eo-ro-part-a-b",
+    "theme": "teal",
+    "ribbon": "🎥 VIDEO COURSE",
+    "live": false,
+    "kicker": "RPSC • EO / RO",
+    "big1": "EO / RO",
+    "big2": "Part A + B",
+    "pill": "EXAM 2027",
+    "photo": "team-rajendra-rajpurohit.png",
+    "photos": [],
+    "shareText": "🎥 Complete Video Course",
+    "ogImage": "launch/assets/og-eo-ro-part-a-b.jpg"
+   },
+   {
     "code": "484289",
     "slug": "teaching-methods-book",
     "theme": "gold",
@@ -386,21 +401,6 @@
     ],
     "shareText": "📘 3D में किताब घुमाकर देखें",
     "ogImage": "launch/assets/og-teaching-methods-book-v2.jpg"
-   },
-   {
-    "code": "793424",
-    "slug": "eo-ro-part-a-b",
-    "theme": "teal",
-    "ribbon": "🎥 VIDEO COURSE",
-    "live": false,
-    "kicker": "RPSC • EO / RO",
-    "big1": "EO / RO",
-    "big2": "Part A + B",
-    "pill": "EXAM 2027",
-    "photo": "team-rajendra-rajpurohit.png",
-    "photos": [],
-    "shareText": "🎥 Complete Video Course",
-    "ogImage": "launch/assets/og-eo-ro-part-a-b.jpg"
    },
    {
     "code": "801692",
