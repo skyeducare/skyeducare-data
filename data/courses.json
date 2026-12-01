@@ -826,7 +826,8 @@
     "learningStats": "Videos, PDFs & Mock Tests",
     "categories": [
       "all",
-      "recorded"
+      "recorded",
+      "notes"
     ],
     "tags": [
       "CLASSES",
