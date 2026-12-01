@@ -288,7 +288,7 @@
    "link": "https://www.youtube.com/@skyeducare"
   }
  ],
- "localEditedAt": 1796137986086,
+ "localEditedAt": 1796138033006,
  "directorTile": {
   "name": "S.K. KATARIYA",
   "role": "Director & Founder — SKY EDUCARE",
@@ -304,7 +304,7 @@
   "fbBooks": "लेखक — शिक्षण विधियाँ एवं शिक्षा मनोविज्ञान | SKY EDUCARE",
   "fbPhoto": ""
  },
- "publishedAt": 1796137986086,
+ "publishedAt": 1796138033006,
  "newLaunches": {
   "active": true,
   "eyebrow": "JUST DROPPED • 2027",
@@ -366,6 +366,28 @@
     "ogImage": "launch/assets/og-english-2nd-grade.jpg"
    },
    {
+    "code": "484289",
+    "slug": "teaching-methods-book",
+    "theme": "gold",
+    "ribbon": "📘 NEW BOOK",
+    "live": false,
+    "book3d": {
+     "front": "launch/assets/tm-book-front-v2.jpg",
+     "back": "launch/assets/tm-book-back-v2.jpg",
+     "spine": "launch/assets/tm-book-spine-v2.jpg",
+     "edge": "launch/assets/tm-book-fore-edge-v2.jpg",
+     "ratio": 0.796,
+     "thick": 0.0423
+    },
+    "photos": [],
+    "chips": [
+     "📖 Printed Book",
+     "🚚 Home Delivery"
+    ],
+    "shareText": "📘 3D में किताब घुमाकर देखें",
+    "ogImage": "launch/assets/og-teaching-methods-book-v2.jpg"
+   },
+   {
     "code": "793424",
     "slug": "eo-ro-part-a-b",
     "theme": "teal",
@@ -403,28 +425,6 @@
     "pill": "NEW 2027",
     "photo": "team-2-ashok.jpg?v=13",
     "photos": []
-   },
-   {
-    "code": "484289",
-    "slug": "teaching-methods-book",
-    "theme": "gold",
-    "ribbon": "📘 NEW BOOK",
-    "live": false,
-    "book3d": {
-     "front": "launch/assets/tm-book-front-v2.jpg",
-     "back": "launch/assets/tm-book-back-v2.jpg",
-     "spine": "launch/assets/tm-book-spine-v2.jpg",
-     "edge": "launch/assets/tm-book-fore-edge-v2.jpg",
-     "ratio": 0.796,
-     "thick": 0.0423
-    },
-    "photos": [],
-    "chips": [
-     "📖 Printed Book",
-     "🚚 Home Delivery"
-    ],
-    "shareText": "📘 3D में किताब घुमाकर देखें",
-    "ogImage": "launch/assets/og-teaching-methods-book-v2.jpg"
    },
    {
     "code": "46259",
