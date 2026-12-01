@@ -4,9 +4,22 @@
     "484289": {
       "categories": [
         "all",
-        "recorded",
         "notes"
-      ]
+      ],
+      "badge": "Printed Book & Home Delivery",
+      "headerClass": "header-notes"
+    },
+    "913338": {
+      "badge": "Printed Book & Home Delivery"
+    },
+    "587365": {
+      "badge": "PDF"
+    },
+    "581923": {
+      "badge": "PDF"
+    },
+    "281280": {
+      "badge": "PDF"
     }
   },
   "hideCourses": [],
