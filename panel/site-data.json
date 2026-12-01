@@ -319,9 +319,9 @@
     "ribbon": "📘 NEW BOOK",
     "live": false,
     "book3d": {
-     "front": "launch/assets/eo-ro-book-front.jpg",
-     "back": "launch/assets/eo-ro-book-back.jpg",
-     "spine": "launch/assets/eo-ro-book-spine.jpg"
+     "front": "launch/assets/eo-ro-book-front-v2.jpg",
+     "back": "launch/assets/eo-ro-book-back-v2.jpg",
+     "spine": "launch/assets/eo-ro-book-spine-v2.jpg"
     },
     "photos": [
      "launch/assets/eo-ro-book-photo1.jpg",
@@ -333,7 +333,7 @@
      "🚚 Home Delivery"
     ],
     "shareText": "📘 3D में किताब घुमाकर देखें",
-    "ogImage": "launch/assets/og-eo-ro-book.jpg"
+    "ogImage": "launch/assets/og-eo-ro-book-v2.jpg"
    },
    {
     "code": "886195",
