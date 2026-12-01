@@ -304,7 +304,7 @@
   "fbBooks": "लेखक — शिक्षण विधियाँ एवं शिक्षा मनोविज्ञान | SKY EDUCARE",
   "fbPhoto": ""
  },
- "publishedAt": 1796136287276,
+ "publishedAt": 1796137432741,
  "newLaunches": {
   "active": true,
   "eyebrow": "JUST DROPPED • 2027",
@@ -435,10 +435,12 @@
     "ribbon": "📘 NEW BOOK",
     "live": false,
     "book3d": {
-     "front": "launch/assets/teaching-methods-book-front.jpg",
-     "back": "launch/assets/teaching-methods-book-back.jpg",
-     "spine": "launch/assets/teaching-methods-book-spine.jpg",
-     "ratio": 0.795
+     "front": "launch/assets/tm-book-front-v2.jpg",
+     "back": "launch/assets/tm-book-back-v2.jpg",
+     "spine": "launch/assets/tm-book-spine-v2.jpg",
+     "edge": "launch/assets/tm-book-fore-edge-v2.jpg",
+     "ratio": 0.796,
+     "thick": 0.0423
     },
     "photos": [],
     "chips": [
@@ -446,7 +448,7 @@
      "🚚 Home Delivery"
     ],
     "shareText": "📘 3D में किताब घुमाकर देखें",
-    "ogImage": "launch/assets/og-teaching-methods-book.jpg"
+    "ogImage": "launch/assets/og-teaching-methods-book-v2.jpg"
    }
   ]
  },
