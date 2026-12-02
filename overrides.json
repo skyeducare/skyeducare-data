@@ -1,6 +1,14 @@
 {
   "_help": "यहाँ लिखे बदलाव हर अपडेट के बाद भी बने रहते हैं। courses: कोर्स code के हिसाब से कोई भी field बदलें (जैसे faculty, badge, categories)। hideCourses: इन code वाले कोर्स वेबसाइट पर न दिखें। courseOrderFirst: ये code सबसे ऊपर दिखें। videos: वीडियो id के हिसाब से field बदलें (जैसे courseCode)। hideVideos: ये वीडियो न दिखें। pinVideos: ये वीडियो सबसे ऊपर दिखें। kind: book (छपी किताब) / pdf / course — यह लिखने पर सिंक उसी हिसाब से रखेगा; न लिखें तो सिंक ख़ुद पहचानता है (Physical Delivery चालू = किताब, नाम में PDF = PDF)। rawDescription: हाथ से लिखा विवरण (skyeducare.in पर विवरण दोबारा बदलते ही .in वाला अपने आप दिखेगा)।",
   "courses": {
+    "281280": {
+      "badge": "PDF",
+      "kind": "pdf",
+      "learningStats": "PDF Notes (App में पढ़ें)",
+      "tags": [
+        "PDF NOTES"
+      ]
+    },
     "484289": {
       "categories": [
         "all",
@@ -18,15 +26,12 @@
         "🎯 शिक्षक भर्ती एवं पात्रता परीक्षा हेतु"
       ]
     },
-    "913338": {
-      "badge": "Printed Book & Home Delivery",
-      "kind": "book",
-      "validity": "📖 Printed Book (Hard Copy)",
+    "581923": {
+      "badge": "PDF",
+      "kind": "pdf",
+      "learningStats": "PDF Notes (App में पढ़ें)",
       "tags": [
-        "🚚 Home Delivery",
-        "📑 अध्यायवार एवं धारावार व्याख्या",
-        "📊 तालिकाएँ व तुलनात्मक चार्ट",
-        "📝 अभ्यास प्रश्न (व्याख्या सहित)"
+        "PDF NOTES"
       ]
     },
     "587365": {
@@ -37,26 +42,23 @@
         "PDF NOTES"
       ]
     },
-    "581923": {
-      "badge": "PDF",
-      "kind": "pdf",
-      "learningStats": "PDF Notes (App में पढ़ें)",
+    "913338": {
+      "badge": "Printed Book & Home Delivery",
+      "kind": "book",
+      "validity": "📖 Printed Book (Hard Copy)",
       "tags": [
-        "PDF NOTES"
-      ]
-    },
-    "281280": {
-      "badge": "PDF",
-      "kind": "pdf",
-      "learningStats": "PDF Notes (App में पढ़ें)",
-      "tags": [
-        "PDF NOTES"
+        "🚚 Home Delivery",
+        "📑 अध्यायवार एवं धारावार व्याख्या",
+        "📊 तालिकाएँ व तुलनात्मक चार्ट",
+        "📝 अभ्यास प्रश्न (व्याख्या सहित)"
       ]
     }
   },
   "hideCourses": [],
   "courseOrderFirst": [],
   "videos": {},
-  "hideVideos": [],
+  "hideVideos": [
+    "YvtpSMlsc2U"
+  ],
   "pinVideos": []
 }
