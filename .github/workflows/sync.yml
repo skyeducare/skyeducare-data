@@ -8,6 +8,7 @@ on:
     paths:
       - overrides.json
       - scripts/sync.py
+      - sync-request.txt   # एडमिन पैनल का "अभी अपडेट करें" बटन यह फ़ाइल बदलता है
 
 permissions:
   contents: write

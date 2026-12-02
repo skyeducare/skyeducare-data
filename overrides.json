@@ -1,5 +1,5 @@
 {
-  "_help": "यहाँ लिखे बदलाव हर अपडेट के बाद भी बने रहते हैं। courses: कोर्स code के हिसाब से कोई भी field बदलें (जैसे faculty, badge, categories)। hideCourses: इन code वाले कोर्स वेबसाइट पर न दिखें। courseOrderFirst: ये code सबसे ऊपर दिखें। videos: वीडियो id के हिसाब से field बदलें (जैसे courseCode)। hideVideos: ये वीडियो न दिखें। pinVideos: ये वीडियो सबसे ऊपर दिखें।",
+  "_help": "यहाँ लिखे बदलाव हर अपडेट के बाद भी बने रहते हैं। courses: कोर्स code के हिसाब से कोई भी field बदलें (जैसे faculty, badge, categories)। hideCourses: इन code वाले कोर्स वेबसाइट पर न दिखें। courseOrderFirst: ये code सबसे ऊपर दिखें। videos: वीडियो id के हिसाब से field बदलें (जैसे courseCode)। hideVideos: ये वीडियो न दिखें। pinVideos: ये वीडियो सबसे ऊपर दिखें। kind: book (छपी किताब) / pdf / course — यह लिखने पर सिंक उसी हिसाब से रखेगा; न लिखें तो सिंक ख़ुद पहचानता है (Physical Delivery चालू = किताब, नाम में PDF = PDF)। rawDescription: हाथ से लिखा विवरण (skyeducare.in पर विवरण दोबारा बदलते ही .in वाला अपने आप दिखेगा)।",
   "courses": {
     "484289": {
       "categories": [
@@ -22,12 +22,11 @@
       "badge": "Printed Book & Home Delivery",
       "kind": "book",
       "validity": "📖 Printed Book (Hard Copy)",
-      "learningStats": "भाग B सम्पूर्ण पाठ्यक्रम • धारावार नोट्स • संस्करण 2027",
       "tags": [
         "🚚 Home Delivery",
-        "📑 धारावार नोट्स",
-        "📊 चार्ट व सारणियाँ",
-        "📝 विगत प्रश्न-पत्र विश्लेषण"
+        "📑 अध्यायवार एवं धारावार व्याख्या",
+        "📊 तालिकाएँ व तुलनात्मक चार्ट",
+        "📝 अभ्यास प्रश्न (व्याख्या सहित)"
       ]
     },
     "587365": {

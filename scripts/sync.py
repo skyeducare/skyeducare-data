@@ -222,6 +222,119 @@ def learning_stats(res):
     return ", ".join(parts) if parts else None
 
 
+# ---------------------------------------------------------------- किताब / PDF / कोर्स की पहचान
+# skyeducare.in हर चीज़ को "About this course" लिखता है, इसलिए यहाँ ख़ुद पहचानते हैं:
+#   1. overrides.json में courses.<code>.kind लिखा हो तो वही (book / pdf / course)
+#   2. Classplus में "Physical Delivery" चालू हो (isPhysicalDeliveryEnabled = 1) तो छपी हुई किताब
+#   3. नाम में PDF हो तो PDF;  नाम में Book / पुस्तक / किताब / Printed हो तो किताब
+#   4. वीडियो और टेस्ट 0 हों और नाम में Notes / नोट्स हो तो PDF
+# यह हर सिंक में दोबारा चलता है, इसलिए app का डेटा कभी पहचान को पलट नहीं सकता।
+BOOK_TITLE_WORDS = ["book", "पुस्तक", "किताब", "printed", "hard copy", "हार्ड कॉपी"]
+COURSE_ONLY_RE = re.compile(
+    r"validity|वैधता|वैलिडिटी|वेलिडिटी|recorded|रिकॉर्डेड|रिकॉर्डेड|test ?series|टेस्ट ?सीरीज़?|mock ?test|मॉक ?टेस्ट|"
+    r"live ?class|लाइव ?(क्लास|कक्षा)|video ?(class|lecture)|वीडियो ?(कक्षा|क्लास|लेक्चर)|doubt ?(class|session)", re.I)
+BOOK_BADGE = "Printed Book & Home Delivery"
+PDF_BADGE = "PDF"
+BOOK_VALIDITY = "📖 Printed Book (Hard Copy)"
+
+
+def norm_desc(d):
+    """Classplus कभी-कभी \u2028 (line separator) भेजता है; उसे सामान्य नई लाइन बनाते हैं।"""
+    return str(d or "").replace("\r\n", "\n").replace("\r", "\n").replace("\u2028", "\n").replace("\u2029", "\n")
+
+
+def classify_kind(raw, title, forced=None):
+    if forced in ("book", "pdf", "course"):
+        return forced
+    t = (title or "").lower()
+    if str((raw or {}).get("isPhysicalDeliveryEnabled") or 0) == "1":
+        return "book"
+    if "pdf" in t:
+        return "pdf"
+    if has(t, BOOK_TITLE_WORDS):
+        return "book"
+    res = (raw or {}).get("resources") or {}
+    if isinstance(res, dict) and not res.get("videos") and not res.get("tests") and has(t, ["notes", "नोट्स"]):
+        return "pdf"
+    return "course"
+
+
+def strip_course_lines(desc):
+    """किताब के विवरण से कोर्स वाली लाइनें (validity, recorded/live class, test series आदि) हटाता है।"""
+    # सिर्फ़ छोटी (bullet जैसी) लाइनें हटें; किताब के बारे में लंबे पैराग्राफ़ वैसे ही रहें
+    out = [l for l in (desc or "").split("\n") if not (len(l.strip()) < 110 and COURSE_ONLY_RE.search(l))]
+    text = re.sub(r"\n\s*\n(?=\s*[✔✅•])", "\n", "\n".join(out))  # ✔ वाली लाइनों के बीच ख़ाली लाइन नहीं
+    return re.sub(r"\n{3,}", "\n\n", text).strip()
+
+
+def clean_line(line):
+    c = re.sub(r"^[✔✅•\-\*📖🎥📝📊💬📱⭐✍️🏢🗣️📞🚚🔒🎯📘📗🏙️🎓📚✨📅\s]+", "", line.strip())
+    return re.sub(r"^\d{1,2}[.)]\s+", "", c).strip()
+
+
+def book_features(desc):
+    """किताब की ख़ूबियाँ: पहले ✔ वाली लाइनें, फिर • वाली (कोर्स वाली बातें छोड़कर)।"""
+    ticks, bullets = [], []
+    for line in (desc or "").split("\n"):
+        s = line.strip()
+        if not s or COURSE_ONLY_RE.search(s) or re.search(r"helpline|हेल्पलाइन|whatsapp|संपर्क", s, re.I):
+            continue
+        c = clean_line(s)
+        if len(c) < 6:
+            continue
+        if s[:1] in "✔✅":
+            ticks.append(c)
+        elif s[:1] in "•-*":
+            bullets.append(c)
+    feats = []
+    for c in ticks + bullets:
+        if c not in feats and len(feats) < 8:
+            feats.append(c)
+    return feats or extract_features(desc)
+
+
+def book_pages(desc):
+    m = re.search(r"(\d{2,4})\s*\+?\s*(पृष्ठ|पेज|pages?)", desc or "", re.I)
+    return int(m.group(1)) if m else None
+
+
+def apply_kind_profile(course, kind, desc):
+    """किताब / PDF को उसी के हिसाब से रखता है। कोर्स को नहीं छूता।"""
+    course["kind"] = kind
+    if kind == "course":
+        course.pop("inDescription", None)
+        return course
+    cats = [c for c in (course.get("categories") or ["all"]) if c not in ("live", "recorded", "test", "tests")]
+    if "notes" not in cats:
+        cats.append("notes")
+    course["categories"] = sorted(set(cats))
+    course["headerClass"] = "header-notes"
+    if kind == "book":
+        clean = strip_course_lines(desc)
+        course["badge"] = BOOK_BADGE
+        course["validity"] = BOOK_VALIDITY
+        pages = book_pages(desc)
+        course["learningStats"] = (f"लगभग {pages} पृष्ठ • Printed Book" if pages else "Printed Book (Hard Copy)")
+        if not course.get("tags") or set(course.get("tags") or []) & {"CLASSES", "TEST SERIES", "PDF NOTES"}:
+            course["tags"] = ["🚚 Home Delivery", "📖 Printed Book"]
+        course["rawDescription"] = clean
+        if clean != desc:
+            course["inDescription"] = desc  # .in वाला असली विवरण (बदलाव पहचानने के लिए)
+        else:
+            course.pop("inDescription", None)
+        course["features"] = book_features(clean)
+        course["shortDesc"] = short_desc_of(course.get("title"), clean)
+    else:  # pdf
+        course["badge"] = PDF_BADGE
+        course["learningStats"] = "PDF Notes (App में पढ़ें)"
+        if not course.get("tags") or set(course.get("tags") or []) & {"CLASSES", "TEST SERIES"}:
+            course["tags"] = ["PDF NOTES"]
+        course["features"] = [f for f in (course.get("features") or extract_features(desc))
+                              if not re.search(r"video|वीडियो|\blive\b|लाइव|test ?series|टेस्ट ?सीरीज|mock|मॉक", f, re.I)] or ["PDF Notes (App में पढ़ें)"]
+        course.pop("inDescription", None)
+    return course
+
+
 def fetch_classplus():
     all_courses, offset, total = [], 0, None
     while True:
@@ -241,7 +354,8 @@ def fetch_classplus():
     return all_courses, total
 
 
-def sync_courses(old_courses):
+def sync_courses(old_courses, forced_kinds=None):
+    forced_kinds = forced_kinds or {}
     raw, total = fetch_classplus()
     raw = [c for c in raw if str(c.get("isPublished", 1)) != "0"]
     log(f"Classplus: {len(raw)} published courses (totalCount={total})")
@@ -259,7 +373,7 @@ def sync_courses(old_courses):
         disc = float(c.get("discount") or 0)
         sell = max(0.0, orig - disc)
         pct = round(disc / orig * 100) if orig > 0 and disc > 0 else 0
-        desc = c.get("description") or c.get("courseDescription") or ""
+        desc = norm_desc(c.get("description") or c.get("courseDescription") or "")
         fields = {
             "code": code,
             "title": title,
@@ -274,14 +388,14 @@ def sync_courses(old_courses):
         if old:
             course = dict(old)
             before = json.dumps([course.get(k) for k in ("title", "price", "originalPrice", "discount", "rawDescription")], ensure_ascii=False)
-            desc_changed = (course.get("rawDescription") or "") != desc
+            desc_changed = (course.get("inDescription") or course.get("rawDescription") or "") != desc
             course.update(fields)
             if desc_changed:
                 course["features"] = extract_features(desc)
                 course["shortDesc"] = short_desc_of(title, desc)
                 course["validity"] = validity_of(desc)
             after = json.dumps([course.get(k) for k in ("title", "price", "originalPrice", "discount", "rawDescription")], ensure_ascii=False)
-            if before != after:
+            if before != after or desc_changed:
                 changed.append(title)
         else:
             badge, header, cats = determine_badge_and_categories(title)
@@ -307,6 +421,9 @@ def sync_courses(old_courses):
             if fields.get("imageUrl"):
                 course["imageUrl"] = fields["imageUrl"]
             added.append(f"{title} -> {course['faculty']} / {', '.join(cats)}")
+        kind = classify_kind(c, title, forced_kinds.get(code))
+        if kind != "course" or course.get("kind"):
+            apply_kind_profile(course, kind, desc)
         course["id"] = idx
         out.append(course)
     seen = {str(c.get("id")) for c in raw}
@@ -478,7 +595,18 @@ def apply_overrides(courses, blogs, ov):
         if code in hide_c:
             continue
         if code in edits and isinstance(edits[code], dict):
-            c = dict(c, **edits[code])
+            e = dict(edits[code])
+            base_in = e.pop("_inDescription", None)
+            if "rawDescription" in e:
+                now_in = c.get("inDescription") or c.get("rawDescription") or ""
+                if base_in is not None and base_in != now_in:
+                    # एडमिन में हाथ से लिखा विवरण, लेकिन बाद में skyeducare.in पर विवरण फिर बदला: .in वाला नया विवरण दिखे
+                    for k in ("rawDescription", "features", "shortDesc"):
+                        e.pop(k, None)
+                else:
+                    e["descManual"] = True
+            e = {k: v for k, v in e.items() if not k.startswith("_")}
+            c = dict(c, **e)
         cs.append(c)
     order = [str(x) for x in ov.get("courseOrderFirst", [])]
     if order:
@@ -551,7 +679,9 @@ def main():
 
     courses = old_courses
     try:
-        courses, added, changed, removed = sync_courses(old_courses)
+        ov0 = load_json(OVERRIDES_FILE, {})
+        forced = {str(k): v.get("kind") for k, v in (ov0.get("courses") or {}).items() if isinstance(v, dict) and v.get("kind")}
+        courses, added, changed, removed = sync_courses(old_courses, forced)
         log(f"Courses: {len(courses)} total, {len(added)} new, {len(changed)} changed, {len(removed)} removed")
         for a in added:
             log("  + " + a)
