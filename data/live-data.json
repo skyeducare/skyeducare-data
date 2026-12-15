@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:18:16Z",
+  "updatedAt": "2026-12-15T21:50:58Z",
   "courses": [
     {
       "id": 1,
@@ -1386,6 +1386,40 @@
     }
   ],
   "blogs": [
+    {
+      "id": "fiuFIxayA3w",
+      "title": "EO RO New vacancy | EO RO 2027 | #eoro2026 #rpsceoro #rpsc | eo ro notification",
+      "date": "Dec 15, 2026",
+      "publishedAt": "2026-12-15T10:21:17+00:00",
+      "type": "short",
+      "faculty": "Rajendra Rajpurohit Sir (NET - Political Science)",
+      "category": "Polity & EO/RO",
+      "summary": "इस वीडियो लेक्चर में Rajendra Rajpurohit Sir द्वारा 'EO RO New vacancy | EO RO 2027 | #eoro2026 #rpsceoro #rpsc | eo ro notification' विषय पर परीक्षा उपयोगी व्याख्या, ट्रिक्स एवं महत्वपूर्ण प्रश्न।",
+      "notes": [
+        "लेक्चर के मुख्य संप्रत्यय (Core Concepts) एवं नियम स्पष्टीकरण।",
+        "परीक्षा हॉल में समय प्रबंधन एवं सटीक उत्तर चयन की विशेष तकनीक।",
+        "SKY EDUCARE मोबाइल ऐप एवं पोर्टल पर उपलब्ध पैनल PDF एवं टेस्ट सीरीज।"
+      ],
+      "courseCode": "913338",
+      "courseTitle": "✅ राजस्थान EO / RO Classroom Notes (भाग – B) | संस्करण 2027"
+    },
+    {
+      "id": "CmpBxGiG3sg",
+      "title": "EO / RO 2027| RPSC EO RO New Vacancy Latest News | 76 Posts | राजस्थान ईओ आरओ नई भर्ती अपडेट",
+      "date": "Dec 15, 2026",
+      "publishedAt": "2026-12-15T04:14:11+00:00",
+      "type": "recorded",
+      "faculty": "Rajendra Rajpurohit Sir (NET - Political Science)",
+      "category": "Polity & EO/RO",
+      "summary": "Rajasthan में RPSC EO (Executive Officer Grade-4) और RO (Revenue Officer Grade-2) New Vacancy 2026 का इंतजार कर रहे अभ्यर्थियों के लिए बड़ी अपडेट सामने आई है। Finance Department की ओर से कुल 76 Posts को Approval मिल च...",
+      "notes": [
+        "लेक्चर के मुख्य संप्रत्यय (Core Concepts) एवं नियम स्पष्टीकरण।",
+        "परीक्षा हॉल में समय प्रबंधन एवं सटीक उत्तर चयन की विशेष तकनीक।",
+        "SKY EDUCARE मोबाइल ऐप एवं पोर्टल पर उपलब्ध पैनल PDF एवं टेस्ट सीरीज।"
+      ],
+      "courseCode": "913338",
+      "courseTitle": "✅ राजस्थान EO / RO Classroom Notes (भाग – B) | संस्करण 2027"
+    },
     {
       "id": "UYhosfYCU8w",
       "title": "RPSC 1st grade english #rpsc  2nd grade english, new batch start now",
