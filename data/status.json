@@ -1,8 +1,6 @@
 {
-  "lastChange": "2026-12-26T12:05:46Z",
+  "lastChange": "2026-12-27T13:52:48Z",
   "courses": 39,
-  "videos": 50,
-  "errors": [
-    "youtube: HTTP Error 503: Service Unavailable"
-  ]
+  "videos": 51,
+  "errors": []
 }

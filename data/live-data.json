@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:05:46Z",
+  "updatedAt": "2026-12-27T13:52:48Z",
   "courses": [
     {
       "id": 1,
@@ -7,9 +7,9 @@
       "title": "✅ राजस्थान EO / RO Classroom Notes (भाग – B) | संस्करण 2027",
       "badge": "Printed Book & Home Delivery",
       "headerClass": "header-notes",
-      "price": "₹610",
+      "price": "₹510",
       "originalPrice": "₹2,510",
-      "discount": "76% OFF",
+      "discount": "80% OFF",
       "validity": "📖 Printed Book (Hard Copy)",
       "faculty": "Rajendra Rajpurohit Sir (NET - Political Science)",
       "learningStats": "भाग B सम्पूर्ण पाठ्यक्रम • धारावार नोट्स • संस्करण 2027",
@@ -1386,6 +1386,23 @@
     }
   ],
   "blogs": [
+    {
+      "id": "ErDDiIOv_iQ",
+      "title": "EO RO Classroom Notes / Book / Guide भाग B लॉन्च | राजेन्द्र राजपुरोहित सर | SKY EDUCARE #eoro2027",
+      "date": "Dec 27, 2026",
+      "publishedAt": "2026-12-27T07:15:01+00:00",
+      "type": "recorded",
+      "faculty": "Rajendra Rajpurohit Sir (NET - Political Science)",
+      "category": "Polity & EO/RO",
+      "summary": "📘 EO / RO Classroom Notes – भाग B | आज लॉन्च!",
+      "notes": [
+        "लेक्चर के मुख्य संप्रत्यय (Core Concepts) एवं नियम स्पष्टीकरण।",
+        "परीक्षा हॉल में समय प्रबंधन एवं सटीक उत्तर चयन की विशेष तकनीक।",
+        "SKY EDUCARE मोबाइल ऐप एवं पोर्टल पर उपलब्ध पैनल PDF एवं टेस्ट सीरीज।"
+      ],
+      "courseCode": "913338",
+      "courseTitle": "✅ राजस्थान EO / RO Classroom Notes (भाग – B) | संस्करण 2027"
+    },
     {
       "id": "eVcvuj2pOq4",
       "title": "CET question #reet #reet2027 #eoro",
