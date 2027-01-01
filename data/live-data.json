@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:15:11Z",
+  "updatedAt": "2027-01-01T09:56:21Z",
   "courses": [
     {
       "id": 1,
@@ -752,9 +752,9 @@
       "title": "✅ REET Mains (3rd Grade) English",
       "badge": "RECORDED BATCH",
       "headerClass": "header-rec",
-      "price": "₹1,499",
+      "price": "₹999",
       "originalPrice": "₹7,000",
-      "discount": "79% OFF",
+      "discount": "86% OFF",
       "validity": "1 Year Validity",
       "faculty": "Ashok Jangir Sir (NET - English, RPSC Lecturer)",
       "learningStats": "Videos, PDFs & Mock Tests",
