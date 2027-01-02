@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:56:21Z",
+  "updatedAt": "2027-01-02T17:08:05Z",
   "courses": [
     {
       "id": 1,
@@ -1072,6 +1072,41 @@
     },
     {
       "id": 31,
+      "code": "295940",
+      "title": "3rd ग्रेड शिक्षक भर्ती Level-1 | Complete Course",
+      "badge": "RECORDED BATCH",
+      "headerClass": "header-rec",
+      "price": "₹1,399",
+      "originalPrice": "₹4,000",
+      "discount": "65% OFF",
+      "validity": "1 Year Validity",
+      "faculty": "Dr. Sahil Gurjar Sir (Ph.D, NET-JRF, Hindi Subject Head)",
+      "learningStats": "439 Videos, 137 PDFs",
+      "categories": [
+        "all",
+        "recorded"
+      ],
+      "tags": [
+        "CLASSES",
+        "PDF NOTES",
+        "TEST SERIES"
+      ],
+      "shortDesc": "3rd ग्रेड शिक्षक भर्ती (Level-1) – संपूर्ण तैयारी बैच में आपका स्वागत है!",
+      "rawDescription": "3rd ग्रेड शिक्षक भर्ती (Level-1) – संपूर्ण तैयारी बैच में आपका स्वागत है!\nयह कोर्स विशेष रूप से उन अभ्यर्थियों के लिए तैयार किया गया है जो Basic से Advance लेवल तक व्यवस्थित तैयारी कर 3rd ग्रेड शिक्षक (Level-1) बनने का अपना सपना साकार करना चाहते हैं।\n\nयह बैच नवीनतम पाठ्यक्रम (Latest Syllabus) और परीक्षा पैटर्न को ध्यान में रखकर अनुभवी शिक्षकों द्वारा तैयार किया गया है।\n📚 पाठ्यक्रम में शामिल विषय (Subjects Covered):\nराजस्थान का भूगोल, इतिहास, कला-संस्कृति एवं राजस्थानी भाषा\nराजस्थान का सामान्य ज्ञान, शैक्षिक परिदृश्य, RTE अधिनियम एवं सामयिक विषय (Current Affairs)\nविद्यालय विषय (हिंदी, अंग्रेजी, गणित, सामान्य विज्ञान, सामाजिक अध्ययन)\nशैक्षणिक रीति विज्ञान (Teaching Methods)\nशैक्षणिक मनोविज्ञान (Educational Psychology)\nसूचना तकनीकी (Information Technology / ICT)",
+      "features": [
+        "3rd ग्रेड शिक्षक भर्ती (Level-1) – संपूर्ण तैयारी बैच में आपका स्वागत है!",
+        "यह कोर्स विशेष रूप से उन अभ्यर्थियों के लिए तैयार किया गया है जो Basic से Advance लेवल तक व्यवस्थित तैयारी कर 3rd ग्रेड शिक्षक (Level-1) बनने का अपना सपना साकार करना चाहते हैं।",
+        "यह बैच नवीनतम पाठ्यक्रम (Latest Syllabus) और परीक्षा पैटर्न को ध्यान में रखकर अनुभवी शिक्षकों द्वारा तैयार किया गया है।",
+        "पाठ्यक्रम में शामिल विषय (Subjects Covered):",
+        "राजस्थान का भूगोल, इतिहास, कला-संस्कृति एवं राजस्थानी भाषा",
+        "राजस्थान का सामान्य ज्ञान, शैक्षिक परिदृश्य, RTE अधिनियम एवं सामयिक विषय (Current Affairs)",
+        "विद्यालय विषय (हिंदी, अंग्रेजी, गणित, सामान्य विज्ञान, सामाजिक अध्ययन)"
+      ],
+      "autoAdded": "2027-01-02",
+      "imageUrl": "https://cdn-wl-assets.classplus.co/production/single/ezkzz/59d8fb6b-1dbc-460b-80db-93d15bf2165c.jpg"
+    },
+    {
+      "id": 32,
       "code": "281280",
       "title": "REET 2025 शिक्षण विधियाँ PDF (Hindi + Sanskrit+ SST) Teaching Methods PDF",
       "badge": "PDF",
@@ -1104,7 +1139,7 @@
       "kind": "pdf"
     },
     {
-      "id": 32,
+      "id": 33,
       "code": "266191",
       "title": "✅ UP - PGT / TGT (प्रवक्ता / स्नातक)  Hindi  2026",
       "badge": "RECORDED BATCH",
@@ -1137,7 +1172,7 @@
       "imageUrl": "https://cdn-wl-assets.classplus.co/production/single/ezkzz/3d8f0d1c-5864-46dc-b0a0-e9e93f14bdc7.jpg"
     },
     {
-      "id": 33,
+      "id": 34,
       "code": "151474",
       "title": "✅ Hindi (हिंदी)- 1st + 2nd Grade (New Syllabus Based)",
       "badge": "RECORDED BATCH",
@@ -1173,7 +1208,7 @@
       "imageUrl": "https://cdn-wl-assets.classplus.co/production/single/ezkzz/78466ffd-d5dc-4174-9160-dc42e5851e32.png"
     },
     {
-      "id": 34,
+      "id": 35,
       "code": "150484",
       "title": "✅  2nd Grade Hindi ( हिन्दी द्वितीय पत्र ) New Syllabus Based",
       "badge": "RECORDED BATCH",
@@ -1209,7 +1244,7 @@
       "imageUrl": "https://cdn-wl-assets.classplus.co/production/single/ezkzz/3726b990-f4c7-4aab-bc6e-57159e55d854.png"
     },
     {
-      "id": 35,
+      "id": 36,
       "code": "148797",
       "title": "✅ RPSC 1st Grade Hindi (सम्पूर्ण हिंदी ) New Syllabus Based Course",
       "badge": "RECORDED BATCH",
@@ -1245,7 +1280,7 @@
       "imageUrl": "https://cdn-wl-assets.classplus.co/production/single/ezkzz/3ff85a27-5dda-4aea-ac72-712f8b64df51.png"
     },
     {
-      "id": 36,
+      "id": 37,
       "code": "143243",
       "title": "New ✅ 1st Grade (1st Paper-GK) Complete",
       "badge": "RECORDED BATCH",
@@ -1281,7 +1316,7 @@
       "imageUrl": "https://cdn-wl-assets.classplus.co/production/single/ezkzz/8f63f3f7-a5f2-4b60-93c0-3fb2d606e6c3.jpg"
     },
     {
-      "id": 37,
+      "id": 38,
       "code": "143236",
       "title": "New ✅ 2nd Grade ( GK)",
       "badge": "RECORDED BATCH",
@@ -1313,7 +1348,7 @@
       "imageUrl": "https://ali-cdn-wl-assets.classplus.co/production/single/ezkzz/c5fab163-904a-46a3-ada3-d1f8e555e6bf.jpg"
     },
     {
-      "id": 38,
+      "id": 39,
       "code": "46271",
       "title": "REET  (Level - 1) 2027",
       "badge": "RECORDED BATCH",
@@ -1349,7 +1384,7 @@
       "imageUrl": "https://cdn-wl-assets.classplus.co/production/single/ezkzz/e14e75bf-cb49-459a-a7da-a55c5c04950d.jpg"
     },
     {
-      "id": 39,
+      "id": 40,
       "code": "46259",
       "title": "(NEW) REET (पात्रता परीक्षा) 2027 : Level-2 _ Science & Math",
       "badge": "RECORDED BATCH",
